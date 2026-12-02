@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 (2026-12-02)
+
+- Update dnclient to 1.1.0
+
 ## 1.0.1 (2026-11-23)
 
 - Update dnclient to 1.0.1
